@@ -4,6 +4,8 @@
 
 최근에는 AI를 코드 생성에만 쓰지 않고 요구 분석, 작업 계획, 독립 리뷰, 검증 기준으로 나눠 개발 과정에 적용하고 있습니다. 어디까지 맡길지와 무엇을 완료로 볼지는 직접 정하고, 결과는 다시 확인하는 방식입니다.
 
+**포트폴리오:** [이승제 · Frontend Engineer](https://leeseungje.github.io/ai-delivery-lab/)
+
 ## Selected projects
 
 ### [AI Delivery Lab](https://github.com/leeseungje/ai-delivery-lab)
